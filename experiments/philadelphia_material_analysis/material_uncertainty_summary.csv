@@ -1,0 +1,3 @@
+hazard_scenario,building_count,mean_within_building_material_variance,mean_material_damage_range,median_material_damage_range,mean_material_damage_std,pooled_damage_variance,material_variance_share_of_pooled_variance
+higher_velocity,93745,42608036.97583833,8282.330476803201,7275.5339946797685,6527.483203795957,1757430482.726986,0.024244507759831217
+lower_velocity,93745,5.30656723710818e-24,0.0,0.0,2.303598757837002e-12,480860688.3782458,1.1035560538344581e-32

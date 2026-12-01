@@ -20,3 +20,6 @@ classifiers = [
 ]
 license = {file = "LICENSE"}
 keywords = ["flood risk", "depth-damage functions"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
