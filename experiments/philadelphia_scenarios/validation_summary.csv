@@ -1,0 +1,4 @@
+scenario,records_checked,failures
+masonry,100,0
+reinforced_concrete,100,0
+wood,100,0
